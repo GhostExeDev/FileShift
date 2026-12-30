@@ -1,0 +1,49 @@
+﻿<Window x:Class="FileShift.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FileShift"
+        mc:Ignorable="d"
+        Title="FileShift" Height="450" Width="800">
+    <Grid x:Name="homePage" Background="#FF254150" Loaded="homePage_Loaded">
+        <Label x:Name="folderPathLabel" Content="Selected Path: " HorizontalAlignment="Left" Margin="174,16,0,0" VerticalAlignment="Top" Foreground="White" FontFamily="Unispace" FontSize="16"/>
+        <TextBox x:Name="folderSelectedPath" HorizontalAlignment="Left" Margin="331,20,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="270" FontFamily="Unispace" FontSize="16"/>
+        <Button x:Name="openFolderButton" Content="..." HorizontalAlignment="Left" Margin="619,20,0,0" VerticalAlignment="Top" Width="101" FontFamily="Unispace" FontSize="16" Click="openFolderButton_Click">
+            <Button.Effect>
+                <DropShadowEffect/>
+            </Button.Effect>
+        </Button>
+        <ListView x:Name="fileListView" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="189,55,10,10" Background="#FF31353C" Foreground="White" FontFamily="Unispace" FontSize="16">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Name" DisplayMemberBinding="{Binding Name}" Width="200"/>
+                    <GridViewColumn Header="Type" DisplayMemberBinding="{Binding Extension}" Width="80"/>
+                    <GridViewColumn Header="Size" DisplayMemberBinding="{Binding Length}" Width="100"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Button x:Name="sortFilesButton" Content="Sort Files" HorizontalAlignment="Left" Margin="10,55,0,0" VerticalAlignment="Top" Height="44" Width="156" FontFamily="Unispace" FontSize="16" Background="#FF31353C" BorderBrush="White" Foreground="White" Click="sortFilesButton_Click">
+            <Button.Effect>
+                <DropShadowEffect/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="searchFilesButton" Content="Search Files" HorizontalAlignment="Left" Margin="10,120,0,0" VerticalAlignment="Top" Height="44" Width="156" FontFamily="Unispace" FontSize="16" Background="#FF31353C" BorderBrush="White" Foreground="White" Click="searchFilesButton_Click">
+            <Button.Effect>
+                <DropShadowEffect/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="deleteFileButton" Content="Delete File" HorizontalAlignment="Left" Margin="10,189,0,0" VerticalAlignment="Top" Height="44" Width="156" FontFamily="Unispace" FontSize="16" Background="#FF31353C" BorderBrush="White" Foreground="White" Click="deleteFileButton_Click">
+            <Button.Effect>
+                <DropShadowEffect/>
+            </Button.Effect>
+        </Button>
+        <Button x:Name="openFileButton" Content="Open File" HorizontalAlignment="Left" Margin="10,262,0,0" VerticalAlignment="Top" Height="44" Width="156" FontFamily="Unispace" FontSize="16" Background="#FF31353C" BorderBrush="White" Foreground="White" Click="openFileButton_Click">
+            <Button.Effect>
+                <DropShadowEffect/>
+            </Button.Effect>
+        </Button>
+        <Label x:Name="totalFilesLabel" Content="Total Files: 0" HorizontalAlignment="Left" Margin="19,372,0,0" VerticalAlignment="Top" FontFamily="Unispace" FontSize="16" Foreground="White"/>
+
+    </Grid>
+</Window>
