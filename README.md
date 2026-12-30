@@ -60,6 +60,8 @@ FileShift currently supports the following categories:
 ## Screenshots
 
 Screenshots of the application will be added here.
+<img width="785" height="453" alt="image" src="https://github.com/user-attachments/assets/efd7fb3d-b8cb-45c6-b61e-0bc94900354a" />
+
 
 ## About the Project
 
