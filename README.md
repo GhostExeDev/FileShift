@@ -5,7 +5,7 @@ FileShift is a Windows desktop application built with C# and WPF that helps user
 I created FileShift to solve a common problem many PC users face: keeping their folders organized. Manually sorting through large numbers of files can be time-consuming, so FileShift automates the process by identifying file types and moving them into their own categorized folders.
 
 ## Features
-
+- **Open files** - Open files from within the app. 
 - **Folder Selection** – Choose any folder on your PC to organize.
 - **File Scanning** – Scan the selected folder and display its files.
 - **Automatic File Sorting** – Identify files by their extensions and organize them into categorized folders.
